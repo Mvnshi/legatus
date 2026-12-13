@@ -19,7 +19,7 @@
     "@radix-ui/react-radio-group": "1.5.4",
     "@radix-ui/react-tabs": "1.2.4",
     "@radix-ui/react-tooltip": "1.4.4",
-    "motion": "14.0.0",
+    "motion": "15.0.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "xp.css": "0.2.6"
