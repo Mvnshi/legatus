@@ -14,10 +14,3 @@ updates:
     groups:
       actions:
         patterns: ["*"]
-  - package-ecosystem: npm
-    directory: /site
-    schedule:
-      interval: weekly
-    groups:
-      site-minor-and-patch:
-        update-types: ["minor", "patch"]
